@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 import scanpy as sc
-# Reading cellxgene h5ad file - BRCA stromal dataset
+# Reading cellxgene h5ad file - BRCA stromal
 
 print("1: Reading the h5ad file")
 adata = sc.read_h5ad("sc-cxg-test.h5ad")
